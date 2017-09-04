@@ -4,7 +4,9 @@
 # Design Flow
 User Interface runs on a SimpleHTTPServer which acts as a API server and routes requests to respective microservices. Clicking on individual buttons in the UI calls the respective microservices. Clicking on the Communication button places a request from the Python server(localhost:5000) to Java(localhost:8080) and Node(localhost:3000) servers. Their response is routed back to the client via the Python server
 
-# Instructions 
+# Instructions  
+Clone Repository to your machine  
+
 ## Start server for java microservice
 Install java 1.8  
 Navigate to /java-microservice  
