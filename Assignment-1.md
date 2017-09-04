@@ -16,6 +16,10 @@ Server should be up listening at localhost:8080/hi
 ## Start server for node microservice
 Install npm, express, cors  
 Navigate to /node-microservice  
+(Optional) To install npm modules
+```
+npm install
+```
 Run command `npm start` from  terminal  
 Server should be up listening at localhost:3000/api/sayhello
 
