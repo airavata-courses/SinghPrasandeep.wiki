@@ -8,7 +8,7 @@ A user can send messages to a RabbitMQ queue(s) using the API server. User Inter
 You can confirm with RabbitMQ by going to localhost:15672, logging as a guest and verifying the "queues" tab. You will see updations under queues tab for each click of send/receive button on the API server.
 
 # Instructions  
-Clone Repository to your machine  
+Clone Master Repository to your machine  
 
 ## Install RabbitMQ server
 Install [RabbitMQ](https://www.rabbitmq.com/download.html) server on your local machine and make sure its up and running  
@@ -18,7 +18,7 @@ Go to localhost:15672 and log in as guest to the RabbitMQ server
 
 ## Start server for node microservice
 Install npm, express, cors  
-Navigate to /node-microservice  
+Navigate to Assignment2/node-microservice  
 (Optional) To install npm modules
 ```
 npm install
@@ -28,11 +28,11 @@ Server should be up listening at localhost:3000/api/sayhello
 
 ## Start server for python microservice
 Install python 2.7, flask, flask_cors, requests, pika  
-Navigate to /python-microservice  
+Navigate to Assignment2/python-microservice  
 Run command `python api.py` from  terminal  
 Server should be up listening at localhost:5000/greeting  
   
 ## Start API server for User Interface
-Navigate to /UI  
+Navigate to Assignment2/UI  
 Run command `python server_ui.py`  
 Go to `localhost:8000` to access the application
