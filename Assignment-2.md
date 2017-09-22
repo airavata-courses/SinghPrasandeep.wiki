@@ -12,8 +12,8 @@ A user can send messages to a RabbitMQ queue(s) using the API server. User Inter
 * Can send multiple messages from Python microservices and Node Microservices.  
 * Can receive all messages in a queue one by one by clicking Python's receive button more than once. (Will show nothing if the queue is empty)  
   
-You can confirm with RabbitMQ by going to http://149.165.156.204:15672, logging as a guest and verifying the "queues" tab. You will see updations under queues tab for each click of send/receive button on the API server.
+You can confirm with RabbitMQ by going to http://129.114.17.180:15672, logging as a guest and verifying the "queues" tab. You will see updations under queues tab for each click of send/receive button on the API server.
 
 # Instructions  
-Go to [Run Application](http://149.165.156.204:8000/) to run the application  
+Go to [Run Application](http://129.114.17.180:8000/) to run the application  
 *Note : If on clicking SEND, you do not see any output, click on the RECEIVE button. Both sent and received messages will get displayed
