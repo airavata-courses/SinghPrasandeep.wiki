@@ -1,13 +1,20 @@
-# Dockerize RabbitMQ  
-This is a sub-task of issue "Dockerize RabbitMQ" - AIRAVATA-2090 (https://issues.apache.org/jira/browse/AIRAVATA-2090)
+# Containerize Airavata components   
+![](https://github.com/SinghPrasandeep/airavata/blob/develop/Design.png)
 
 ### Goal  
-To dockerize RabbitMQ that is part of Airavata PGA. It is a part of dockerizing the entire Airavata  
- 
-### Research so far:  
-There is documentation specifying individual steps that are required to be followed. Working on putting them inside a single Dockerfile and building images directly.  
-Documentation link - https://cwiki.apache.org/confluence/display/AIRAVATA/4.+Dockerizing+all+Airavata+components
+Individual components should be separated and put inside separate VMs. Communication and configuration of VMs should occur through a single command. Orchestration of components could be achieved through Docker Swarm, Mesos, or Kubernetes which suits best. Dependencies and order of deployment should be handled in order to achieve successful deployment of all components
 
-JIRA : https://issues.apache.org/jira/browse/AIRAVATA-2091  
-Commit id : 3db63c78380f21d35979a9f0f14efdd1891ff318  
-Pull request : #120
+## Research so far  
+Design Proposed  
+Separate VMs for airavata components in progress
+
+## Future Work  
+Orchestration using Kubernetes, Docker Swarm or Mesos
+
+JIRA :   
+ https://issues.apache.org/jira/browse/AIRAVATA-2547  
+ https://issues.apache.org/jira/browse/AIRAVATA-2545   
+ https://issues.apache.org/jira/browse/AIRAVATA-2544   
+ https://issues.apache.org/jira/browse/AIRAVATA-2550
+
+Pull request : #120 https://github.com/apache/airavata/pull/120
