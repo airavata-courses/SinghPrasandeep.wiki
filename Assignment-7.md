@@ -22,6 +22,13 @@ Created landing page for User Dashboard, updated Request Model
 ##### Created screen for new user registrations  
 User registration is simple and requires only 3 fields. The user is routed to the dashboard on successful creation of the account. URL endpoint : dashboard/register/
 
+## Instruction to Run
+Clone Repository :   https://github.com/SinghPrasandeep/airavata-sandbox.git  
+Go to folder : airavata-sandbox/allocation-manager/django/ResourceAllocationManager   
+Start python server from command line: python manage.py runserver   
+For All requests of a user :   http://127.0.0.1:8000/dashboard/   
+For Create New Request(or click on Create Request link) :  http://127.0.0.1:8000/dashboard/request/add/   
+For New Registration :  http://127.0.0.1:8000/dashboard/register/  
 
 ## References    
 https://issues.apache.org/jira/browse/AIRAVATA-2108  
