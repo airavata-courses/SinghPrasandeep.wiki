@@ -25,10 +25,12 @@ User registration is simple and requires only 3 fields. The user is routed to th
 ## Instruction to Run
 Clone Repository :   https://github.com/SinghPrasandeep/airavata-sandbox.git  
 Go to folder : airavata-sandbox/allocation-manager/django/ResourceAllocationManager   
-Start python server from command line: python manage.py runserver   
-For All requests of a user :   http://127.0.0.1:8000/dashboard/   
-For Create New Request(or click on Create Request link) :  http://127.0.0.1:8000/dashboard/request/add/   
-For New Registration :  http://127.0.0.1:8000/dashboard/register/  
+Start python server from command line: `python manage.py runserver`   
+- For All requests of a user :   [http://127.0.0.1:8000/dashboard/ ](http://127.0.0.1:8000/dashboard/ )  
+- For Create New Request(or click on Create Request link) :  [http://127.0.0.1:8000/dashboard/request/add/](http://127.0.0.1:8000/dashboard/request/add/)
+- For Admin Dashboard : [http://127.0.0.1:8000/dashboard/admin/](http://127.0.0.1:8000/dashboard/admin/)
+- For Approve/Reject request : [http://127.0.0.1:8000/dashboard/admin/request-view/](http://127.0.0.1:8000/dashboard/admin/request-view/)
+- For New Registration :  [http://127.0.0.1:8000/dashboard/register/ ](http://127.0.0.1:8000/dashboard/register/ ) 
 
 ## References    
 https://issues.apache.org/jira/browse/AIRAVATA-2108  
